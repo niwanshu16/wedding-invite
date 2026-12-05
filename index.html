@@ -107,10 +107,45 @@
         #petals-global { position: fixed; inset: 0; z-index: 35; pointer-events: none; overflow: hidden; }
         #petals-global .gp { position: absolute; top: 0; border-radius: 70% 0 70% 0; animation: petalDrop linear infinite; will-change: transform; box-shadow: inset -1px -1px 2px rgba(0,0,0,.12); }
         @media (prefers-reduced-motion: reduce) { #petals-global { display: none; } }
+        section#countdown { background: #faf3e2 !important; }
+        footer.site-footer { background: #f2e0c4 !important; border-top: 1px solid rgba(201,161,90,.4); }
+        section#events { background: linear-gradient(180deg, #f9e8d2 0%, #f2d9bc 100%) !important; }
+        section#venue { background: #fcf3e1 !important; }
+        section#invite { background: linear-gradient(180deg, #f6e9d4 0%, #efe1c9 100%) !important; }
+
+        /* RSVP form */
+        section#rsvp { background: linear-gradient(180deg, #f8e8d2 0%, #f3e2c8 100%) !important; }
+        section#rsvp label.rl { display:block; color:#8f6420; font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin-bottom:.55rem; }
+        section#rsvp .rsvp-input { width:100%; background:#fbf5e8; color:#3d2423; border:1px solid #c9a15a; border-radius:4px; padding:1rem 1rem; font-size:17px; font-family:'Cormorant Garamond',serif; outline:none; -webkit-user-select:text; user-select:text; }
+        section#rsvp .rsvp-input::placeholder { color:#9b8a85; }
+        section#rsvp .rsvp-input:focus { border-color:#6b1040; box-shadow:0 0 0 2px rgba(107,16,64,.12); }
+        section#rsvp .att-btn { flex:1; padding:1.1rem .5rem; border:1px solid #7a3a62; color:#7a1450; background:transparent; border-radius:4px; font-size:.82rem; letter-spacing:.18em; text-transform:uppercase; font-family:'Cormorant Garamond',serif; font-weight:600; }
+        section#rsvp .att-btn.on { background:#6b1040; color:#fff; border-color:#6b1040; }
+        footer.site-footer { background:#e8cfa3 !important; }
     </style>
 </head>
 <body class="relative overflow-x-hidden">
     <div id="petals-global" aria-hidden="true"></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9b25f"/><stop offset=".5" stop-color="#b98a35"/><stop offset="1" stop-color="#e2c27a"/></linearGradient>
+    <linearGradient id="pinkg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8d6dc"/><stop offset="1" stop-color="#eeb3bf"/></linearGradient>
+    <symbol id="nr-wreath" viewBox="0 0 240 240">
+      <circle cx="120" cy="120" r="86" fill="none" stroke="url(#goldg)" stroke-width="1.4"/>
+      <ellipse cx="67.8" cy="194.5" rx="8" ry="2.8" transform="rotate(253.0 67.8 194.5)" fill="#7a9170"/><ellipse cx="64.6" cy="179.1" rx="8" ry="2.8" transform="rotate(185.2 64.6 179.1)" fill="#8fa383"/><circle cx="57.0" cy="187.1" r="1.6" fill="#f1bcc7"/><ellipse cx="48.9" cy="176.8" rx="8" ry="2.8" transform="rotate(269.4 48.9 176.8)" fill="#8fa383"/><ellipse cx="50.2" cy="161.1" rx="8" ry="2.8" transform="rotate(201.5 50.2 161.1)" fill="#7a9170"/><ellipse cx="35.8" cy="154.5" rx="8" ry="2.8" transform="rotate(285.7 35.8 154.5)" fill="#8fa383"/><circle cx="46.0" cy="150.3" r="1.6" fill="#f1bcc7"/><ellipse cx="41.4" cy="139.7" rx="8" ry="2.8" transform="rotate(217.9 41.4 139.7)" fill="#8fa383"/><ellipse cx="29.5" cy="129.4" rx="8" ry="2.8" transform="rotate(302.1 29.5 129.4)" fill="#7a9170"/><ellipse cx="39.1" cy="116.8" rx="8" ry="2.8" transform="rotate(234.3 39.1 116.8)" fill="#8fa383"/><circle cx="28.1" cy="116.4" r="1.6" fill="#f1bcc7"/><ellipse cx="30.5" cy="103.5" rx="8" ry="2.8" transform="rotate(318.5 30.5 103.5)" fill="#8fa383"/><ellipse cx="43.2" cy="94.1" rx="8" ry="2.8" transform="rotate(250.6 43.2 94.1)" fill="#7a9170"/><ellipse cx="38.8" cy="78.9" rx="8" ry="2.8" transform="rotate(334.8 38.8 78.9)" fill="#8fa383"/><circle cx="48.6" cy="83.9" r="1.6" fill="#f1bcc7"/><ellipse cx="53.6" cy="73.5" rx="8" ry="2.8" transform="rotate(267.0 53.6 73.5)" fill="#8fa383"/><g transform="translate(34.0 118.8) rotate(125) scale(1.25)"><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(0)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(72)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(144)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(216)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(288)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><circle r="2.1" fill="#e9a3b1"/><circle r=".9" fill="#c9a15a"/></g><g transform="translate(39.6 150.5) rotate(215) scale(0.85)"><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(0)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(72)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(144)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(216)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(288)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><circle r="2.1" fill="#e9a3b1"/><circle r=".9" fill="#c9a15a"/></g><g transform="translate(40.5 87.2) rotate(155) scale(0.7)"><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(0)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(72)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(144)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(216)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(288)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><circle r="2.1" fill="#e9a3b1"/><circle r=".9" fill="#c9a15a"/></g><ellipse cx="158.5" cy="37.5" rx="8" ry="2.8" transform="rotate(63.0 158.5 37.5)" fill="#7a9170"/><ellipse cx="164.3" cy="52.2" rx="8" ry="2.8" transform="rotate(-4.8 164.3 52.2)" fill="#8fa383"/><circle cx="170.4" cy="43.0" r="1.6" fill="#f1bcc7"/><ellipse cx="180.1" cy="51.7" rx="8" ry="2.8" transform="rotate(79.4 180.1 51.7)" fill="#8fa383"/><ellipse cx="181.6" cy="67.4" rx="8" ry="2.8" transform="rotate(11.5 181.6 67.4)" fill="#7a9170"/><ellipse cx="196.9" cy="71.4" rx="8" ry="2.8" transform="rotate(95.7 196.9 71.4)" fill="#8fa383"/><circle cx="187.6" cy="77.3" r="1.6" fill="#f1bcc7"/><ellipse cx="193.9" cy="86.9" rx="8" ry="2.8" transform="rotate(27.9 193.9 86.9)" fill="#8fa383"/><ellipse cx="207.5" cy="95.1" rx="8" ry="2.8" transform="rotate(112.1 207.5 95.1)" fill="#7a9170"/><ellipse cx="200.3" cy="109.1" rx="8" ry="2.8" transform="rotate(44.3 200.3 109.1)" fill="#8fa383"/><circle cx="211.2" cy="107.6" r="1.6" fill="#f1bcc7"/><ellipse cx="211.0" cy="120.7" rx="8" ry="2.8" transform="rotate(128.5 211.0 120.7)" fill="#8fa383"/><ellipse cx="200.1" cy="132.2" rx="8" ry="2.8" transform="rotate(60.6 200.1 132.2)" fill="#7a9170"/><ellipse cx="207.1" cy="146.3" rx="8" ry="2.8" transform="rotate(144.8 207.1 146.3)" fill="#8fa383"/><circle cx="196.6" cy="143.1" r="1.6" fill="#f1bcc7"/><ellipse cx="193.4" cy="154.2" rx="8" ry="2.8" transform="rotate(77.0 193.4 154.2)" fill="#8fa383"/><g transform="translate(204.9 106.3) rotate(-65) scale(1.25)"><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(0)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(72)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(144)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(216)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(288)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><circle r="2.1" fill="#e9a3b1"/><circle r=".9" fill="#c9a15a"/></g><g transform="translate(193.9 76.0) rotate(25) scale(0.85)"><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(0)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(72)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(144)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(216)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(288)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><circle r="2.1" fill="#e9a3b1"/><circle r=".9" fill="#c9a15a"/></g><g transform="translate(204.0 138.5) rotate(-35) scale(0.7)"><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(0)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(72)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(144)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(216)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><ellipse cx="0" cy="-5.2" rx="3.6" ry="5.4" transform="rotate(288)" fill="#f6ccd4" stroke="#e7a9b6" stroke-width=".5"/><circle r="2.1" fill="#e9a3b1"/><circle r=".9" fill="#c9a15a"/></g>
+      <g transform="translate(120 34)">
+<path d="M0 0 C-10 -12 -24 -10 -22 0 C-20 9 -8 6 0 0Z" fill="url(#pinkg)" stroke="#e3a3b1" stroke-width=".5"/>
+<path d="M0 0 C10 -12 24 -10 22 0 C20 9 8 6 0 0Z" fill="url(#pinkg)" stroke="#e3a3b1" stroke-width=".5"/>
+<path d="M0 1 C-4 10 -9 16 -16 22 L-11 23 C-6 19 -2 14 1 5Z" fill="#f1bcc7" stroke="#e3a3b1" stroke-width=".4"/>
+<path d="M0 1 C4 10 9 16 16 22 L11 23 C6 19 2 14 -1 5Z" fill="#f1bcc7" stroke="#e3a3b1" stroke-width=".4"/>
+<circle r="3.2" fill="#e9a3b1"/></g>
+      <text x="54" y="146" font-family="'Great Vibes', cursive" font-size="70" fill="url(#goldg)">N</text>
+      <text x="112" y="146" font-family="'Great Vibes', cursive" font-size="70" fill="url(#goldg)">R</text>
+      <path d="M120 176 c-3 -4 -8 -1 -5 3 l5 5 l5 -5 c3 -4 -2 -7 -5 -3Z" fill="#e9a3b1" transform="scale(.6) translate(80 118)"/>
+    </symbol>
+  </defs>
+</svg>
+
 
 
     <!-- Entry splash: the tap lets the browser play music -->
@@ -123,11 +158,9 @@
             <div class="absolute inset-0" style="background:var(--splash-img) center bottom/cover no-repeat"></div>
             <div class="absolute inset-0 pointer-events-none overflow-hidden" id="petals" aria-hidden="true"></div>
 
-            <div class="absolute left-0 right-0 flex flex-col items-center text-center" style="top:10.5cqh; gap:1.8cqw">
+            <div class="absolute left-0 right-0 flex flex-col items-center text-center" style="top:9cqh; gap:1.6cqw">
                 <p class="font-serif font-semibold" style="color:#8a6a1f; font-size:2.8cqw; letter-spacing:.25em">।। श्री गणेशाय नमः ।।</p>
-                <div class="rounded-full flex items-center justify-center" style="width:11cqw; height:11cqw; border:1px solid #C59B27; background:rgba(255,255,255,.55); box-shadow:0 0 0 .7cqw rgba(197,155,39,.15)">
-                    <span class="font-script" style="color:#9A771C; font-size:4.3cqw">N&amp;R</span>
-                </div>
+                <svg viewBox="0 0 240 240" role="img" aria-label="N and R monogram" style="width:15cqw; height:15cqw; margin:-1cqw 0"><use href="#nr-wreath"/></svg>
 
                 <div class="relative" style="padding:3.6cqw 7cqw; margin-top:1cqw; border:1px solid rgba(154,119,28,.7); background:rgba(255,255,255,.45); backdrop-filter:blur(3px)">
                     <span class="absolute left-1/2 -translate-x-1/2" style="top:-2.2cqw; color:#9A771C; font-size:3cqw; background:#eef1ed; padding:0 1cqw; line-height:1">✦</span>
@@ -144,12 +177,6 @@
 
     <!-- Audio Player -->
     <div class="fixed right-4 z-50 flex items-center gap-3 md:bottom-6" style="bottom:calc(5.25rem + env(safe-area-inset-bottom))">
-        <div id="music-indicator" class="hidden sm:flex items-center gap-1 bg-white/95 backdrop-blur px-3 py-2 rounded-full border border-gold-300 shadow-lg">
-            <span class="w-1 h-3 bg-gold-400 rounded-full animate-pulse"></span>
-            <span class="w-1 h-5 bg-gold-500 rounded-full animate-pulse delay-100"></span>
-            <span class="w-1 h-2 bg-gold-400 rounded-full animate-pulse delay-200"></span>
-            <span class="text-xs font-serif italic text-gold-600 ml-1">Ishq Hai</span>
-        </div>
         <button id="music-btn" onclick="toggleAudio()" aria-label="Toggle Audio" class="w-12 h-12 rounded-full bg-gold-400 text-white flex items-center justify-center shadow-xl hover:bg-gold-500 transition-all transform hover:scale-105 active:scale-95 border-2 border-white">
             <i id="music-icon" data-lucide="music" class="w-5 h-5"></i>
         </button>
@@ -160,12 +187,13 @@
     <!-- Navigation -->
     <nav class="fixed top-0 left-0 right-0 z-40 glass-nav transition-all duration-300 px-4 py-3" style="padding-top:calc(.75rem + env(safe-area-inset-top))">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <a href="#hero" class="font-script text-2xl md:text-3xl text-gold-600 font-bold tracking-wide">N & R</a>
+            <a href="#hero" aria-label="Home" class="logo-link"><svg viewBox="0 0 240 240" role="img" aria-label="N and R monogram" width="46" height="46"><use href="#nr-wreath"/></svg></a>
             <div class="hidden md:flex items-center space-x-8 font-serif text-sm tracking-widest uppercase text-gray-700 font-medium">
                 <a href="#hero" class="hover:text-gold-500 transition-colors">Home</a>
                 <a href="#invite" class="hover:text-gold-500 transition-colors">Invite</a>
                 <a href="#events" class="hover:text-gold-500 transition-colors">Events</a>
                 <a href="#venue" class="hover:text-gold-500 transition-colors">Venue</a>
+                <a href="#rsvp" class="hover:text-gold-500 transition-colors">RSVP</a>
             </div>
         </div>
     </nav>
@@ -173,10 +201,9 @@
     <!-- Bottom tab bar (mobile app style) -->
     <nav class="tabbar flex md:hidden" aria-label="Sections">
         <a href="#hero" class="tab" data-target="hero"><i data-lucide="house" class="w-5 h-5"></i>Home</a>
-        <a href="#invite" class="tab" data-target="invite"><i data-lucide="mail-open" class="w-5 h-5"></i>Invite</a>
         <a href="#events" class="tab" data-target="events"><i data-lucide="calendar-days" class="w-5 h-5"></i>Events</a>
         <a href="#venue" class="tab" data-target="venue"><i data-lucide="map-pin" class="w-5 h-5"></i>Venue</a>
-        <a href="#wishes" class="tab" data-target="wishes"><i data-lucide="messages-square" class="w-5 h-5"></i>Wishes</a>
+        <a href="#rsvp" class="tab" data-target="rsvp"><i data-lucide="mail-check" class="w-5 h-5"></i>RSVP</a>
     </nav>
 
     <!-- Hero -->
@@ -210,66 +237,84 @@
                 <canvas id="scratch-canvas" class="absolute inset-0 w-full h-full touch-none cursor-pointer transition-opacity duration-700"></canvas>
             </div>
             <p class="font-serif uppercase mt-4" style="color:#c9a95c; letter-spacing:.3em; font-size:.7rem">Tap to reveal our wedding date</p>
+            <div id="cal-actions" class="hidden mt-5 flex-col items-center gap-3 transition-opacity duration-700" style="opacity:0">
+                <p class="font-serif italic" style="color:#e6dcc4; font-size:1.05rem">Save the dates — 21 to 24 January 2027</p>
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <button onclick="downloadICS()" class="inline-flex items-center gap-2 px-6 py-2.5 text-white font-serif font-semibold uppercase text-xs shadow-lg border border-gold-300 active:scale-95" style="letter-spacing:.2em; background:linear-gradient(135deg,#E5C789,#C59B27,#9A771C)">
+                        <i data-lucide="calendar-plus" class="w-4 h-4"></i> Add to Calendar
+                    </button>
+                    <a id="gcal-link" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-2.5 font-serif font-semibold uppercase text-xs border active:scale-95" style="letter-spacing:.2em; color:#f0dca8; border-color:#e5c789">
+                        Google Calendar
+                    </a>
+                </div>
+            </div>
         </div>
     </section>
 
 
     <!-- Blessings -->
-    <section id="blessings" class="py-20 px-4">
-        <div class="max-w-3xl mx-auto text-center space-y-8">
-            <div class="mx-auto mb-3 w-14 h-14 rounded-full flex items-center justify-center" style="border:1px solid #C59B27;background:rgba(255,255,255,.6);box-shadow:0 0 0 3px rgba(197,155,39,.15)"><span class="font-script text-xl text-gold-600">N&amp;R</span></div>
-            <span class="font-script text-3xl sm:text-4xl text-gold-500">With Blessings</span>
-            <p class="font-serif italic text-gray-600 text-lg">By the infinite grace of the Almighty and the blessings of our elders</p>
+    <section id="blessings" class="py-16 px-4">
+        <div class="relative mx-auto text-center" style="max-width:52rem; border:1px solid rgba(201,169,92,.55); padding:4.2rem 1.4rem 3.6rem">
+            <span class="absolute left-1/2" style="top:0; transform:translate(-50%,-50%); background:#190a2e; padding:.55rem 1.3rem; color:#e5c789; font-size:1.2rem; line-height:1">✦</span>
 
-            <div class="space-y-2">
-                <h2 class="font-script text-5xl sm:text-6xl text-gray-800">Niwanshu</h2>
-                <p class="font-serif text-gray-600">Grandson of Late Laduram Saboo &amp; Late Smt. Shanti Devi Saboo</p>
-                <p class="font-serif text-gray-600">Son of Mr. Vishnu Maheshwari &amp; Late Sunita Maheshwari</p>
-            </div>
-            <p class="text-gold-400 text-3xl font-script">with</p>
-            <div class="space-y-2">
-                <h2 class="font-script text-5xl sm:text-6xl text-gray-800">Dr. Ritvika</h2>
-                <p class="font-serif text-gray-600">Granddaughter of Late Mr. Baidnath Kheria &amp; Late Mrs. Jai Devi</p>
-                <p class="font-serif text-gray-600">Daughter of Mr. Kailash Kumar &amp; Mrs. Anita Kheria</p>
+            <p class="font-serif uppercase font-semibold" style="color:#e5c789; letter-spacing:.35em; font-size:.8rem">✦ &nbsp;With Blessings&nbsp; ✦</p>
+            <p class="font-serif italic mx-auto mt-6" style="color:#f4ecd8; font-size:clamp(1.3rem, 4.6vw, 1.9rem); line-height:1.5; max-width:34rem">By the infinite grace of the Almighty and the blessings of our elders</p>
+
+            <div class="mt-8">
+                <h2 class="font-names" style="font-size:clamp(3.4rem, 15vw, 6rem); line-height:1.25; padding:.1em .15em">Niwanshu</h2>
+                <p class="font-serif italic" style="color:#f4ecd8; font-size:clamp(1.05rem, 3.6vw, 1.4rem); line-height:1.7">Grandson of Late Shanti Devi Saboo &amp; Late Laduram Saboo</p>
+                <p class="font-serif italic" style="color:#f4ecd8; font-size:clamp(1.05rem, 3.6vw, 1.4rem); line-height:1.7">Son of Late Sunita Maheshwari &amp; Shri Vishnu Kumar Maheshwari</p>
             </div>
 
-            <p class="font-serif italic text-gray-600 pt-4">Together with our families, we request the honour of your presence as we take our seven sacred steps.</p>
+            <p class="font-serif italic my-7" style="color:#c9a95c; font-size:1.5rem">with</p>
+
+            <div>
+                <h2 class="font-names" style="font-size:clamp(3.4rem, 15vw, 6rem); line-height:1.25; padding:.1em .15em">Dr. Ritvika</h2>
+                <p class="font-serif italic" style="color:#f4ecd8; font-size:clamp(1.05rem, 3.6vw, 1.4rem); line-height:1.7">Granddaughter of Late Smt. Jai Devi &amp; Late Shri Baidnath Kheria</p>
+                <p class="font-serif italic" style="color:#f4ecd8; font-size:clamp(1.05rem, 3.6vw, 1.4rem); line-height:1.7">Daughter of Smt. Anita Kheria &amp; Shri Kailash Kumar</p>
+            </div>
+
+            <div class="flex items-center justify-center gap-3 mt-9" style="color:#c9a95c"><span class="block h-px w-14" style="background:#c9a95c; opacity:.7"></span><span>✦</span><span class="block h-px w-14" style="background:#c9a95c; opacity:.7"></span></div>
+            <p class="font-serif italic mx-auto mt-5" style="color:#e6dcc4; font-size:1.2rem; max-width:32rem">Together with our families, we request the honour of your presence as we take our seven sacred steps.</p>
         </div>
     </section>
 
 
-    <!-- Invite message + countdown -->
-    <section id="invite" class="py-20 px-4" style="background:#faf8f3">
-        <div class="max-w-3xl mx-auto text-center space-y-6">
-            <div class="mx-auto mb-3 w-14 h-14 rounded-full flex items-center justify-center" style="border:1px solid #C59B27;background:rgba(255,255,255,.6);box-shadow:0 0 0 3px rgba(197,155,39,.15)"><span class="font-script text-xl text-gold-600">N&amp;R</span></div>
-            <p class="font-serif uppercase tracking-[0.3em] text-xs font-semibold" style="color:#9A771C">With the blessings of the Almighty</p>
-            <h2 class="font-serif text-3xl sm:text-5xl text-[#5b4a2a]">The Maheshwari Family &amp; The Kheria Family</h2>
-            <p class="font-serif italic text-gray-600 text-lg">request the honour of your presence</p>
-            <p class="text-gold-400">❧</p>
-            <p class="font-serif text-gray-700 text-lg leading-relaxed max-w-xl mx-auto">As our beloved Niwanshu and Dr. Ritvika begin their journey together, we invite you to share in days of prayer, music and joy — and to bless them as they take their seven sacred steps.</p>
+    <!-- Invite message (cream page) -->
+    <section id="invite" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center" style="gap:1.4rem">
+            <svg viewBox="0 0 240 240" width="190" height="190" role="img" aria-label="N and R monogram" style="max-width:60vw; height:auto"><use href="#nr-wreath"/></svg>
+            <p style="color:#b8893a; font-size:.8rem; letter-spacing:.35em; text-transform:uppercase; font-weight:600">With the blessings of the Almighty</p>
+            <h2 style="color:#6b1040; font-size:clamp(2rem, 7vw, 3.8rem); line-height:1.15; font-weight:500">The Maheshwari Family &amp; The Kheria Family</h2>
+            <p style="font-family:'Great Vibes',cursive; color:#9c6b2e; font-size:clamp(2rem, 8vw, 3.6rem); line-height:1.2">request the honour of your presence</p>
+            <div class="flex items-center gap-3" style="color:#c9a15a"><span class="block h-px w-16" style="background:#c9a15a"></span><span>❧</span><span class="block h-px w-16" style="background:#c9a15a"></span></div>
+            <p style="color:#4a2a2a; font-size:1.3rem; line-height:1.6; max-width:34rem">As our beloved Niwanshu and Dr. Ritvika begin their journey together, we invite you to share in days of prayer, music and joy — and to bless them as they take their seven sacred steps.</p>
+        </div>
+    </section>
 
-            <div class="pt-10 space-y-3">
-                <p class="font-serif uppercase tracking-[0.3em] text-xs font-semibold" style="color:#9A771C">Counting every moment</p>
-                <h3 class="font-script text-4xl sm:text-5xl text-gray-800">Until We Say Forever</h3>
-                <p class="text-gold-400 text-sm">✦</p>
-                <p class="font-serif italic text-gray-600">23 January 2027 — the day our families become one.</p>
-                <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto pt-3">
-                <div class="rounded-2xl p-3 text-center shadow-sm" style="background:rgba(255,255,255,.85);border:1px solid rgba(197,155,39,.35)">
-                    <span id="days" class="block font-serif text-3xl sm:text-4xl font-bold text-[#5b4a2a]">00</span>
-                    <span class="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-medium">Days</span>
+    <!-- Countdown (cream page) -->
+    <section id="countdown" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center" style="gap:1.2rem">
+            <p style="color:#b8893a; font-size:.8rem; letter-spacing:.35em; text-transform:uppercase; font-weight:600">Counting every moment</p>
+            <h3 style="color:#6b1040; font-size:clamp(2.2rem, 8vw, 4rem); line-height:1.15; font-weight:500">Until We Say Forever</h3>
+            <div class="flex items-center gap-3" style="color:#c9a15a"><span class="block h-px w-16" style="background:#c9a15a"></span><span>✦</span><span class="block h-px w-16" style="background:#c9a15a"></span></div>
+            <p style="color:#4a2a2a; font-size:1.3rem">23 January 2027 — the day our families become one.</p>
+            <div class="grid grid-cols-4 gap-2 sm:gap-4 w-full max-w-lg pt-3">
+                <div style="background:rgba(255,255,255,.55); border:1px solid #c9a15a; padding:1.4rem .4rem; text-align:center">
+                    <span id="days" class="block font-serif" style="color:#6b1040; font-size:clamp(2rem,9vw,3.2rem); font-weight:600; line-height:1.1">00</span>
+                    <span class="block" style="color:#8f6420; font-size:.68rem; letter-spacing:.25em; text-transform:uppercase; font-weight:600; margin-top:.6rem">Days</span>
                 </div>
-                <div class="rounded-2xl p-3 text-center shadow-sm" style="background:rgba(255,255,255,.85);border:1px solid rgba(197,155,39,.35)">
-                    <span id="hours" class="block font-serif text-3xl sm:text-4xl font-bold text-[#5b4a2a]">00</span>
-                    <span class="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-medium">Hours</span>
+                <div style="background:rgba(255,255,255,.55); border:1px solid #c9a15a; padding:1.4rem .4rem; text-align:center">
+                    <span id="hours" class="block font-serif" style="color:#6b1040; font-size:clamp(2rem,9vw,3.2rem); font-weight:600; line-height:1.1">00</span>
+                    <span class="block" style="color:#8f6420; font-size:.68rem; letter-spacing:.25em; text-transform:uppercase; font-weight:600; margin-top:.6rem">Hours</span>
                 </div>
-                <div class="rounded-2xl p-3 text-center shadow-sm" style="background:rgba(255,255,255,.85);border:1px solid rgba(197,155,39,.35)">
-                    <span id="minutes" class="block font-serif text-3xl sm:text-4xl font-bold text-[#5b4a2a]">00</span>
-                    <span class="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-medium">Minutes</span>
+                <div style="background:rgba(255,255,255,.55); border:1px solid #c9a15a; padding:1.4rem .4rem; text-align:center">
+                    <span id="minutes" class="block font-serif" style="color:#6b1040; font-size:clamp(2rem,9vw,3.2rem); font-weight:600; line-height:1.1">00</span>
+                    <span class="block" style="color:#8f6420; font-size:.68rem; letter-spacing:.25em; text-transform:uppercase; font-weight:600; margin-top:.6rem">Minutes</span>
                 </div>
-                <div class="rounded-2xl p-3 text-center shadow-sm" style="background:rgba(255,255,255,.85);border:1px solid rgba(197,155,39,.35)">
-                    <span id="seconds" class="block font-serif text-3xl sm:text-4xl font-bold text-[#5b4a2a]">00</span>
-                    <span class="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-medium">Seconds</span>
-                </div>
+                <div style="background:rgba(255,255,255,.55); border:1px solid #c9a15a; padding:1.4rem .4rem; text-align:center">
+                    <span id="seconds" class="block font-serif" style="color:#6b1040; font-size:clamp(2rem,9vw,3.2rem); font-weight:600; line-height:1.1">00</span>
+                    <span class="block" style="color:#8f6420; font-size:.68rem; letter-spacing:.25em; text-transform:uppercase; font-weight:600; margin-top:.6rem">Seconds</span>
                 </div>
             </div>
         </div>
@@ -278,71 +323,76 @@
 
 
     <!-- Events -->
-    <section id="events" class="py-20 px-4 bg-[#eef2ec]">
-        <div class="max-w-4xl mx-auto text-center">
-            <div class="mx-auto mb-3 w-14 h-14 rounded-full flex items-center justify-center" style="border:1px solid #C59B27;background:rgba(255,255,255,.6);box-shadow:0 0 0 3px rgba(197,155,39,.15)"><span class="font-script text-xl text-gold-600">N&amp;R</span></div>
-            <span class="font-script text-3xl sm:text-4xl text-gold-500">The Celebration</span>
-            <h2 class="font-serif text-3xl sm:text-5xl text-[#5b4a2a] mb-12">Wedding Itinerary</h2>
-            <div class="space-y-14">
-            <div class="grid md:grid-cols-[140px_1fr] gap-6 items-start">
-                <div class="text-center md:text-left">
-                    <p class="font-serif text-7xl font-bold text-gold-400 leading-none">21</p>
-                    <p class="font-serif uppercase tracking-widest text-gray-700 text-sm mt-1">January 2027</p>
-                    <p class="text-[10px] uppercase tracking-widest text-gold-600 font-semibold mt-1">The Celebrations Begin</p>
-                </div>
-                <div class="space-y-4">
-                    <div class="glass-card rounded-2xl p-5 text-left space-y-1 hover:border-gold-400 transition-all">
-                        
-                        <h4 class="font-serif text-xl font-bold text-gray-800">Mehendi Ceremony</h4>
-                        <p class="text-sm text-gray-600">Henna, music and laughter as the celebrations begin.</p>
-                        <p class="text-xs text-gray-500 flex items-center gap-2 pt-1"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500"></i>Khatu Bagh Resort</p>
+    <section id="events" class="py-20 px-5">
+        <div class="mx-auto" style="max-width:34rem">
+            <div class="text-center flex flex-col items-center" style="gap:1rem; margin-bottom:3rem">
+                <svg viewBox="0 0 240 240" width="130" height="130" role="img" aria-label="N and R monogram" style="max-width:40vw; height:auto"><use href="#nr-wreath"/></svg>
+                <p style="color:#b8893a; font-size:.8rem; letter-spacing:.35em; text-transform:uppercase; font-weight:600">The Celebration</p>
+                <h2 style="color:#6b1040; font-size:clamp(2.4rem, 9vw, 4rem); line-height:1.1; font-weight:500">Wedding Itinerary</h2>
+            </div>
+            
+            <div style="margin-bottom:2.4rem">
+                <div class="flex items-end" style="gap:1rem; margin-bottom:1.4rem">
+                    <span style="color:#6b1040; font-size:clamp(4.5rem,18vw,6.5rem); line-height:.85; font-weight:500">21</span>
+                    <div style="padding-bottom:.4rem">
+                        <p style="color:#6b1040; font-size:clamp(1.3rem,5vw,1.8rem); line-height:1.1">21 January 2027</p>
+                        <p style="color:#8f6420; font-size:.75rem; letter-spacing:.3em; text-transform:uppercase; font-weight:700; margin-top:.4rem">The Celebrations Begin</p>
                     </div>
+                </div>
+                <div style="margin-left:2.2rem; border-left:1px solid #c9a15a">
+                <div class="relative" style="padding-left:1.6rem; padding-bottom:1.8rem">
+                    <span class="absolute" style="left:-5px; top:.35rem; width:9px; height:9px; background:#e8cf9f; transform:rotate(45deg); border:1px solid #c9a15a"></span>
+                    
+                    <h4 style="color:#6b1040; font-size:clamp(1.5rem,5.5vw,2rem); line-height:1.2; font-weight:500">Mehendi Ceremony</h4>
+                    <p style="color:#4a2a2a; font-size:1.05rem; margin-top:.2rem">Henna, music and laughter as the celebrations begin.</p>
+                </div>
                 </div>
             </div>
-                <div class="h-px bg-gold-300/50"></div>
-            <div class="grid md:grid-cols-[140px_1fr] gap-6 items-start">
-                <div class="text-center md:text-left">
-                    <p class="font-serif text-7xl font-bold text-gold-400 leading-none">22</p>
-                    <p class="font-serif uppercase tracking-widest text-gray-700 text-sm mt-1">January 2027</p>
-                    <p class="text-[10px] uppercase tracking-widest text-gold-600 font-semibold mt-1">Colour &amp; Music</p>
-                </div>
-                <div class="space-y-4">
-                    <div class="glass-card rounded-2xl p-5 text-left space-y-1 hover:border-gold-400 transition-all">
-                        <p class="text-xs font-semibold text-gold-600 tracking-wider">Morning</p>
-                        <h4 class="font-serif text-xl font-bold text-gray-800">Haldi Carnival</h4>
-                        <p class="text-sm text-gray-600">A colourful carnival of turmeric, music and fun.</p>
-                        <p class="text-xs text-gray-500 flex items-center gap-2 pt-1"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500"></i>Khatu Bagh Resort</p>
-                    </div>
-                    <div class="glass-card rounded-2xl p-5 text-left space-y-1 hover:border-gold-400 transition-all">
-                        <p class="text-xs font-semibold text-gold-600 tracking-wider">Evening</p>
-                        <h4 class="font-serif text-xl font-bold text-gray-800">Sangeet</h4>
-                        <p class="text-sm text-gray-600">An evening of dance performances, live music and non-stop celebration.</p>
-                        <p class="text-xs text-gray-500 flex items-center gap-2 pt-1"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500"></i>Khatu Bagh Resort</p>
+            <div style="margin-bottom:2.4rem">
+                <div class="flex items-end" style="gap:1rem; margin-bottom:1.4rem">
+                    <span style="color:#6b1040; font-size:clamp(4.5rem,18vw,6.5rem); line-height:.85; font-weight:500">22</span>
+                    <div style="padding-bottom:.4rem">
+                        <p style="color:#6b1040; font-size:clamp(1.3rem,5vw,1.8rem); line-height:1.1">22 January 2027</p>
+                        <p style="color:#8f6420; font-size:.75rem; letter-spacing:.3em; text-transform:uppercase; font-weight:700; margin-top:.4rem">Colour &amp; Music</p>
                     </div>
                 </div>
-            </div>
-                <div class="h-px bg-gold-300/50"></div>
-            <div class="grid md:grid-cols-[140px_1fr] gap-6 items-start">
-                <div class="text-center md:text-left">
-                    <p class="font-serif text-7xl font-bold text-gold-400 leading-none">23</p>
-                    <p class="font-serif uppercase tracking-widest text-gray-700 text-sm mt-1">January 2027</p>
-                    <p class="text-[10px] uppercase tracking-widest text-gold-600 font-semibold mt-1">The Wedding Day</p>
+                <div style="margin-left:2.2rem; border-left:1px solid #c9a15a">
+                <div class="relative" style="padding-left:1.6rem; padding-bottom:1.8rem">
+                    <span class="absolute" style="left:-5px; top:.35rem; width:9px; height:9px; background:#e8cf9f; transform:rotate(45deg); border:1px solid #c9a15a"></span>
+                    <p style="color:#8f6420; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; font-weight:600">Morning</p>
+                    <h4 style="color:#6b1040; font-size:clamp(1.5rem,5.5vw,2rem); line-height:1.2; font-weight:500">Haldi Carnival</h4>
+                    <p style="color:#4a2a2a; font-size:1.05rem; margin-top:.2rem">A colourful carnival of turmeric, music and fun.</p>
                 </div>
-                <div class="space-y-4">
-                    <div class="glass-card rounded-2xl p-5 text-left space-y-1 hover:border-gold-400 transition-all">
-                        <p class="text-xs font-semibold text-gold-600 tracking-wider">5:00 PM ONWARDS</p>
-                        <h4 class="font-serif text-xl font-bold text-gray-800">Wedding Ceremony (Pheras)</h4>
-                        <p class="text-sm text-gray-600">Witness the sacred vows under the mandap as Niwanshu and Dr. Ritvika unite forever.</p>
-                        <p class="text-xs text-gray-500 flex items-center gap-2 pt-1"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500"></i>Khatu Bagh Resort</p>
-                    </div>
-                    <div class="glass-card rounded-2xl p-5 text-left space-y-1 hover:border-gold-400 transition-all">
-                        <p class="text-xs font-semibold text-gold-600 tracking-wider">8:00 PM ONWARDS</p>
-                        <h4 class="font-serif text-xl font-bold text-gray-800">Grand Reception &amp; Feast</h4>
-                        <p class="text-sm text-gray-600">A lavish dinner, cake cutting and photos with the newlyweds.</p>
-                        <p class="text-xs text-gray-500 flex items-center gap-2 pt-1"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500"></i>Khatu Bagh Resort</p>
-                    </div>
+                <div class="relative" style="padding-left:1.6rem; padding-bottom:1.8rem">
+                    <span class="absolute" style="left:-5px; top:.35rem; width:9px; height:9px; background:#e8cf9f; transform:rotate(45deg); border:1px solid #c9a15a"></span>
+                    <p style="color:#8f6420; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; font-weight:600">Evening</p>
+                    <h4 style="color:#6b1040; font-size:clamp(1.5rem,5.5vw,2rem); line-height:1.2; font-weight:500">Sangeet</h4>
+                    <p style="color:#4a2a2a; font-size:1.05rem; margin-top:.2rem">Dance performances, live music and non-stop celebration.</p>
+                </div>
                 </div>
             </div>
+            <div style="margin-bottom:2.4rem">
+                <div class="flex items-end" style="gap:1rem; margin-bottom:1.4rem">
+                    <span style="color:#6b1040; font-size:clamp(4.5rem,18vw,6.5rem); line-height:.85; font-weight:500">23</span>
+                    <div style="padding-bottom:.4rem">
+                        <p style="color:#6b1040; font-size:clamp(1.3rem,5vw,1.8rem); line-height:1.1">23 January 2027</p>
+                        <p style="color:#8f6420; font-size:.75rem; letter-spacing:.3em; text-transform:uppercase; font-weight:700; margin-top:.4rem">The Wedding Day</p>
+                    </div>
+                </div>
+                <div style="margin-left:2.2rem; border-left:1px solid #c9a15a">
+                <div class="relative" style="padding-left:1.6rem; padding-bottom:1.8rem">
+                    <span class="absolute" style="left:-5px; top:.35rem; width:9px; height:9px; background:#e8cf9f; transform:rotate(45deg); border:1px solid #c9a15a"></span>
+                    <p style="color:#8f6420; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; font-weight:600">7:00 PM onwards</p>
+                    <h4 style="color:#6b1040; font-size:clamp(1.5rem,5.5vw,2rem); line-height:1.2; font-weight:500">Grand Reception &amp; Feast</h4>
+                    <p style="color:#4a2a2a; font-size:1.05rem; margin-top:.2rem">A lavish dinner, cake cutting and photos with the newlyweds.</p>
+                </div>
+                <div class="relative" style="padding-left:1.6rem; padding-bottom:1.8rem">
+                    <span class="absolute" style="left:-5px; top:.35rem; width:9px; height:9px; background:#e8cf9f; transform:rotate(45deg); border:1px solid #c9a15a"></span>
+                    <p style="color:#8f6420; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; font-weight:600">4:00 AM · 24 January (after midnight)</p>
+                    <h4 style="color:#6b1040; font-size:clamp(1.5rem,5.5vw,2rem); line-height:1.2; font-weight:500">Wedding Ceremony (Pheras)</h4>
+                    <p style="color:#4a2a2a; font-size:1.05rem; margin-top:.2rem">Witness the sacred vows under the mandap as Niwanshu and Dr. Ritvika unite forever.</p>
+                </div>
+                </div>
             </div>
         </div>
     </section>
@@ -350,71 +400,108 @@
 
 
     <!-- Venue -->
-    <section id="venue" class="py-20 px-4 bg-[#eef2ec]">
-        <div class="max-w-4xl mx-auto text-center space-y-6">
-            <div class="mx-auto mb-3 w-14 h-14 rounded-full flex items-center justify-center" style="border:1px solid #C59B27;background:rgba(255,255,255,.6);box-shadow:0 0 0 3px rgba(197,155,39,.15)"><span class="font-script text-xl text-gold-600">N&amp;R</span></div>
-            <p class="font-serif uppercase tracking-[0.3em] text-xs font-semibold" style="color:#9A771C">We are uniting at</p>
-            <h2 class="font-serif text-4xl sm:text-6xl text-[#5b4a2a]">Khatu Bagh Resort</h2>
-            <p class="font-serif uppercase tracking-[0.2em] text-xs sm:text-sm text-gray-600">Reengus Road, Khatu Shyamji, Rajasthan</p>
-            <p class="text-gold-400 text-sm">✦</p>
+    <section id="venue" class="py-20 px-5">
+        <div class="mx-auto text-center flex flex-col items-center" style="max-width:44rem; gap:1rem">
+            <svg viewBox="0 0 240 240" width="130" height="130" role="img" aria-label="N and R monogram" style="max-width:40vw; height:auto"><use href="#nr-wreath"/></svg>
+            <p style="color:#b8893a; font-size:.8rem; letter-spacing:.35em; text-transform:uppercase; font-weight:600; margin-top:.8rem">We are uniting at</p>
+            <h2 style="font-family:'Great Vibes',cursive; color:#6b1040; font-size:clamp(3.2rem, 14vw, 6rem); line-height:1.2; font-weight:400; padding:.05em .1em">Khatu Bagh Resort</h2>
+            <p style="color:#8f6420; font-size:.85rem; letter-spacing:.3em; text-transform:uppercase; font-weight:700">Reengus Road, Khatu Shyamji, Rajasthan</p>
+            <div class="flex items-center gap-3" style="color:#c9a15a"><span class="block h-px w-16" style="background:#c9a15a"></span><span>✦</span><span class="block h-px w-16" style="background:#c9a15a"></span></div>
 
-            <div class="rounded-3xl overflow-hidden shadow-lg border" style="border-color:rgba(197,155,39,.4)">
-                <div class="w-full h-64 sm:h-80 bg-gray-100">
-                    <iframe title="Wedding Venue Map"
-                        src="https://www.google.com/maps?q=Khatu+Bagh+Resort,+Reengus+Rd,+Khatoo,+Khatu+Shyamji,+Rajasthan+332602&output=embed"
-                        class="w-full h-full border-0" allowfullscreen="" loading="lazy"></iframe>
+            <div class="w-full overflow-hidden" style="border:1px solid #c9a15a; border-radius:14px; box-shadow:0 10px 30px rgba(107,16,64,.12)">
+                <div class="w-full h-64 sm:h-80" style="background:#eee">
+                    <iframe title="Wedding Venue Map" src="https://www.google.com/maps?q=Khatu+Bagh+Resort,+Reengus+Rd,+Khatoo,+Khatu+Shyamji,+Rajasthan+332602&output=embed" class="w-full h-full border-0" allowfullscreen="" loading="lazy"></iframe>
                 </div>
             </div>
 
             <a href="https://www.google.com/maps/dir//Khatu+Bagh+Resort,+Reengus+Rd,+Khatoo,+Khatu+Shyamji,+Rajasthan+332602/@27.3708238,75.4204238,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x396ced622f1f75b1:0x93bda4727914406e!2m2!1d75.4204238!2d27.3708238" target="_blank" rel="noopener"
-               class="inline-flex items-center gap-2 px-8 py-3 text-white font-serif font-semibold tracking-[0.25em] uppercase text-xs shadow-lg border border-gold-300 transition-all active:scale-95"
-               style="background:linear-gradient(135deg,#E5C789,#C59B27,#9A771C)">
+               class="inline-flex items-center gap-2 text-white font-serif font-semibold uppercase shadow-lg transition-all active:scale-95"
+               style="margin-top:.8rem; padding:.85rem 2.2rem; font-size:.78rem; letter-spacing:.25em; border:1px solid #e5c789; background:linear-gradient(135deg,#E5C789,#C59B27,#9A771C)">
                 <i data-lucide="navigation" class="w-4 h-4"></i> Get Directions
             </a>
         </div>
     </section>
 
 
-    <!-- Wishes -->
-    <section id="wishes" class="py-20 px-4">
-        <div class="max-w-4xl mx-auto text-center space-y-8">
-            <div class="mx-auto mb-3 w-14 h-14 rounded-full flex items-center justify-center" style="border:1px solid #C59B27;background:rgba(255,255,255,.6);box-shadow:0 0 0 3px rgba(197,155,39,.15)"><span class="font-script text-xl text-gold-600">N&amp;R</span></div>
-            <span class="font-script text-3xl sm:text-4xl text-gold-500">Blessings & Love</span>
-            <h2 class="font-serif text-3xl sm:text-5xl text-[#5b4a2a]">Wishes for the Couple</h2>
+<!-- RSVP -->
+    <section id="rsvp" class="py-20 px-5">
+        <div class="mx-auto relative" style="max-width:36rem">
+            <div class="text-center flex flex-col items-center" style="gap:1rem; margin-bottom:2.4rem">
+                <p style="color:#b8893a; font-size:.8rem; letter-spacing:.35em; text-transform:uppercase; font-weight:600">✦ &nbsp;Kindly grace us&nbsp; ✦</p>
+                <h2 style="color:#6b1040; font-size:clamp(3rem, 12vw, 5rem); line-height:1.05; letter-spacing:.12em; font-weight:500">RSVP</h2>
+                <p class="italic" style="color:#4a2a2a; font-size:1.35rem; line-height:1.5; max-width:30rem">Your presence is the most precious gift. Kindly let us know you'll be a part of our forever.</p>
+            </div>
 
-            <div class="glass-card rounded-3xl p-6 shadow-md text-left space-y-4">
-                <div class="flex flex-col sm:flex-row gap-3">
-                    <input id="wish-name" type="text" placeholder="Your Name" class="sm:w-1/3 px-4 py-3 text-sm border rounded-xl outline-none focus:border-gold-400">
-                    <input id="wish-msg" type="text" placeholder="Write a warm message for Niwanshu & Dr. Ritvika..." class="sm:w-2/3 px-4 py-3 text-sm border rounded-xl outline-none focus:border-gold-400">
-                    <button onclick="addWish()" class="px-6 py-3 bg-gold-400 text-white text-xs font-bold uppercase rounded-xl hover:bg-gold-500 transition-all">Send</button>
-                </div>
-                <div id="wishes-list" class="space-y-3 pt-4 border-t border-gray-100 max-h-60 overflow-y-auto">
-                    <div class="p-3 bg-white/60 rounded-xl">
-                        <p class="text-xs font-bold text-gray-800">Dr. Sunita & Rajesh Gupta</p>
-                        <p class="text-xs text-gray-600">"Wishing Niwanshu & Dr. Ritvika a wonderful journey of love and laughter ahead! Huge congratulations!"</p>
+            <form id="rsvp-form" onsubmit="handleRSVP(event)" class="space-y-6" novalidate>
+                <div><label class="rl" for="r-name">Full name</label>
+                    <input id="r-name" class="rsvp-input" type="text" placeholder="Your full name" autocomplete="name" required></div>
+
+                <div><label class="rl" for="r-phone">Phone number</label>
+                    <div class="flex items-stretch rsvp-input" style="padding:0; display:flex">
+                        <span style="padding:1rem; color:#6b1040; border-right:1px solid #c9a15a; display:flex; align-items:center">+91</span>
+                        <input id="r-phone" type="tel" inputmode="numeric" placeholder="Your phone number" autocomplete="tel-national" required
+                               style="flex:1; min-width:0; background:transparent; border:0; outline:none; padding:1rem; font-size:17px; font-family:'Cormorant Garamond',serif; color:#3d2423">
+                    </div></div>
+
+                <div><label class="rl" for="r-guests">Number of guests</label>
+                    <input id="r-guests" class="rsvp-input" type="number" min="1" max="20" value="1" inputmode="numeric"></div>
+
+                <div><label class="rl">Will you be attending?</label>
+                    <div class="flex gap-3">
+                        <button type="button" class="att-btn" data-val="Joyfully Accept" onclick="pickAttend(this)">Joyfully accept</button>
+                        <button type="button" class="att-btn" data-val="Regretfully Decline" onclick="pickAttend(this)">Regretfully decline</button>
                     </div>
-                    <div class="p-3 bg-white/60 rounded-xl">
-                        <p class="text-xs font-bold text-gray-800">Karan & Priya</p>
-                        <p class="text-xs text-gray-600">"So thrilled for both of you! Excited to join in the celebrations!"</p>
-                    </div>
+                    <input type="hidden" id="r-attend"></div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div><label class="rl" for="r-date">Date of arrival</label><input id="r-date" class="rsvp-input" type="date"></div>
+                    <div><label class="rl" for="r-time">Time of arrival</label><input id="r-time" class="rsvp-input" type="time"></div>
                 </div>
+
+                <div><label class="rl" for="r-mode">Mode of transport (arrival)</label>
+                    <input id="r-mode" class="rsvp-input" type="text" placeholder="Flight, train, car..."></div>
+
+                <div><label class="rl" for="r-note">Message or dietary notes</label>
+                    <textarea id="r-note" class="rsvp-input" rows="4" placeholder="A note for the couple..."></textarea></div>
+
+                <p id="rsvp-error" class="hidden text-center" style="color:#b3261e; font-size:1.05rem"></p>
+
+                <button id="rsvp-submit" type="submit" class="w-full text-white font-serif font-semibold uppercase shadow-lg transition-all active:scale-95"
+                        style="padding:1.2rem; letter-spacing:.3em; font-size:.85rem; border:1px solid #b98a45; border-radius:4px; background:linear-gradient(135deg,#e8cd96,#b98a45 55%,#8a6338)">Confirm attendance</button>
+            </form>
+
+            <div id="rsvp-success" class="hidden absolute inset-0 flex flex-col items-center justify-center text-center px-6" style="background:rgba(252,242,224,.97); gap:1rem">
+                <svg viewBox="0 0 240 240" width="120" height="120" aria-hidden="true"><use href="#nr-wreath"/></svg>
+                <h3 style="color:#6b1040; font-size:2.4rem; font-weight:500">Thank you!</h3>
+                <p style="color:#4a2a2a; font-size:1.25rem; max-width:24rem">Your response has been received. We look forward to celebrating with you.</p>
+                <button onclick="resetRSVP()" style="margin-top:.6rem; padding:.7rem 1.6rem; border:1px solid #6b1040; color:#6b1040; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; font-weight:700">Submit another response</button>
             </div>
         </div>
     </section>
 
-    <footer class="py-14 px-4 text-center space-y-4 border-t" style="background:#faf8f3;border-color:rgba(197,155,39,.3)">
-        <div class="mx-auto mb-3 w-14 h-14 rounded-full flex items-center justify-center" style="border:1px solid #C59B27;background:rgba(255,255,255,.6);box-shadow:0 0 0 3px rgba(197,155,39,.15)"><span class="font-script text-xl text-gold-600">N&amp;R</span></div>
-        <p class="font-script text-4xl text-gold-600">Niwanshu &amp; Dr. Ritvika</p>
-        <p class="font-serif tracking-[0.3em] text-sm text-gray-600">23.01.2027</p>
-        <p class="text-gold-400 text-sm">✦</p>
-        <div class="space-y-1">
-            <p class="font-serif uppercase tracking-[0.25em] text-xs font-semibold" style="color:#9A771C">For any queries</p>
-            <p class="font-serif italic text-gray-600 text-sm">Reach out at these numbers</p>
-            <p class="font-serif text-xl text-[#5b4a2a] space-x-3">
-                <a href="tel:+919314038442" style="user-select:text">9314038442</a><span class="text-gold-400">·</span><a href="tel:+918107138895" style="user-select:text">8107138895</a><span class="text-gold-400">·</span><a href="tel:+919828234609" style="user-select:text">9828234609</a>
-            </p>
+    <footer class="site-footer px-5 pt-14 pb-10 text-center">
+        <svg viewBox="0 0 240 240" width="170" height="170" role="img" aria-label="N and R monogram" class="mx-auto" style="max-width:50vw; height:auto"><use href="#nr-wreath"/></svg>
+        <p style="font-family:'Great Vibes',cursive; color:#6b1040; font-size:clamp(2.6rem, 11vw, 4.4rem); line-height:1.2; margin-top:.3rem">Niwanshu &amp; Dr. Ritvika</p>
+        <p style="color:#a8782f; letter-spacing:.35em; font-size:.85rem; font-weight:600; margin-top:.4rem">23.01.2027</p>
+
+        <div class="grid grid-cols-2 gap-6 text-left" style="max-width:52rem; margin:3rem auto 0">
+            <div>
+                <p style="color:#6b1040; font-weight:700; font-size:1.05rem">For any queries:</p>
+                <p style="color:#4a2a2a; font-size:1rem; margin-top:.4rem">Reach out at these numbers:</p>
+                <p style="font-size:1.1rem; line-height:1.7; margin-top:.2rem">
+                    <a href="tel:+919314038442" style="color:#7a1450; user-select:text">9314038442</a><br>
+                    <a href="tel:+918107138895" style="color:#7a1450; user-select:text">8107138895</a><br>
+                    <a href="tel:+919828234609" style="color:#7a1450; user-select:text">9828234609</a>
+                </p>
+            </div>
+            <div class="text-right">
+                <p style="color:#6b1040; font-weight:700; font-size:1.05rem">Venue:</p>
+                <p style="color:#4a2a2a; font-size:1rem; margin-top:.4rem">Khatu Bagh Resort</p>
+                <p style="color:#4a2a2a; font-size:1rem">Reengus Road, Khatu Shyamji, Rajasthan</p>
+                <a href="#venue" style="color:#7a1450; font-size:1.05rem; display:inline-block; margin-top:.4rem; text-decoration:underline">Get Directions</a>
+            </div>
         </div>
-        <p class="font-serif text-xs uppercase tracking-widest text-gray-500 pt-4">#NiwanshuWedsRitvika</p>
+        <p style="color:#a8782f; letter-spacing:.25em; font-size:.7rem; text-transform:uppercase; margin-top:2.5rem">#NiwanshuWedsRitvika</p>
     </footer>
 
     <script>
@@ -427,8 +514,7 @@
         const YT_END = 113;       // seconds where it should loop back to YT_START (0 = play to the end)
         let player = null, playerReady = false, wantPlay = false, isPlaying = false;
         const musicIcon = document.getElementById('music-icon');
-        const musicIndicator = document.getElementById('music-indicator');
-
+        
         const ytTag = document.createElement('script');
         ytTag.src = 'https://www.youtube.com/iframe_api';
         document.head.appendChild(ytTag);
@@ -452,7 +538,6 @@
         function setUI(playing) {
             isPlaying = playing;
             musicIcon.setAttribute('data-lucide', playing ? 'pause' : 'music');
-            musicIndicator.classList.toggle('hidden', !playing);
             lucide.createIcons();
         }
 
@@ -518,6 +603,36 @@
             Object.keys(map).forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
         })();
 
+        // Add-to-calendar (shown after the date is revealed)
+        const CAL = {
+            title: "Niwanshu & Dr. Ritvika's Wedding",
+            start: '20270121', endExclusive: '20270125',   // 21–24 Jan 2027, all-day
+            location: 'Khatu Bagh Resort, Reengus Road, Khatoo, Khatu Shyamji, Rajasthan 332602',
+            details: 'Mehendi (21 Jan), Haldi Carnival & Sangeet (22 Jan), Reception (23 Jan evening) and Pheras (4:00 AM, 24 Jan). With the blessings of the Maheshwari and Kheria families.'
+        };
+        function showCal() {
+            const box = document.getElementById('cal-actions');
+            box.classList.remove('hidden'); box.classList.add('flex');
+            setTimeout(() => box.style.opacity = 1, 50);
+            lucide.createIcons();
+        }
+        document.getElementById('gcal-link').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+            + '&text=' + encodeURIComponent(CAL.title) + '&dates=' + CAL.start + '/' + CAL.endExclusive
+            + '&location=' + encodeURIComponent(CAL.location) + '&details=' + encodeURIComponent(CAL.details);
+        function downloadICS() {
+            const esc = t => t.replace(/[\\,;]/g, m => '\\' + m).replace(/\n/g, '\\n');
+            const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Wedding Invitation//EN', 'BEGIN:VEVENT',
+                'UID:' + CAL.start + '-niwanshu-ritvika@wedding', 'DTSTAMP:20260101T000000Z',
+                'DTSTART;VALUE=DATE:' + CAL.start, 'DTEND;VALUE=DATE:' + CAL.endExclusive,
+                'SUMMARY:' + esc(CAL.title), 'LOCATION:' + esc(CAL.location), 'DESCRIPTION:' + esc(CAL.details),
+                'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:Wedding tomorrow', 'END:VALARM',
+                'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+            a.download = 'niwanshu-ritvika-wedding.ics';
+            document.body.appendChild(a); a.click(); a.remove();
+        }
+
         // Scratch-to-reveal date
         (function () {
             const c = document.getElementById('scratch-canvas');
@@ -550,12 +665,12 @@
                 const d = ctx.getImageData(0, 0, c.width, c.height).data;
                 let clear = 0;
                 for (let i = 3; i < d.length; i += 16) if (d[i] === 0) clear++;
-                if (clear / (d.length / 16) > 0.45) { done = true; c.style.opacity = 0; c.style.pointerEvents = 'none'; }
+                if (clear / (d.length / 16) > 0.45) { done = true; c.style.opacity = 0; c.style.pointerEvents = 'none'; showCal(); }
             }
             ['mousedown', 'touchstart'].forEach(ev => c.addEventListener(ev, e => { drawing = true; scratch(e); }, { passive: false }));
             ['mousemove', 'touchmove'].forEach(ev => c.addEventListener(ev, scratch, { passive: false }));
             ['mouseup', 'mouseleave', 'touchend'].forEach(ev => c.addEventListener(ev, () => drawing = false));
-            c.addEventListener('click', () => { if (!done) { done = true; c.style.opacity = 0; c.style.pointerEvents = 'none'; } });
+            c.addEventListener('click', () => { if (!done) { done = true; c.style.opacity = 0; c.style.pointerEvents = 'none'; showCal(); } });
             size();
         })();
 
@@ -577,23 +692,36 @@
         setInterval(updateCountdown, 1000);
         updateCountdown();
 
-        // Wishes
-        function addWish() {
-            const name = document.getElementById('wish-name').value.trim();
-            const msg = document.getElementById('wish-msg').value.trim();
-            if (name && msg) {
-                const el = document.createElement('div');
-                el.className = 'p-3 bg-white/60 rounded-xl transition-all';
-                el.innerHTML = `
-                    <p class="text-xs font-bold text-gray-800">${escapeHtml(name)}</p>
-                    <p class="text-xs text-gray-600">"${escapeHtml(msg)}"</p>`;
-                document.getElementById('wishes-list').prepend(el);
-                document.getElementById('wish-name').value = '';
-                document.getElementById('wish-msg').value = '';
-            }
+        // RSVP -> Google Sheet (via Google Apps Script web app)
+        const RSVP_SCRIPT_URL = 'PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+        function pickAttend(btn) {
+            document.querySelectorAll('.att-btn').forEach(b => b.classList.remove('on'));
+            btn.classList.add('on');
+            document.getElementById('r-attend').value = btn.dataset.val;
         }
-        function escapeHtml(text) {
-            return text.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[m]));
+        function rsvpError(msg) { const e = document.getElementById('rsvp-error'); e.textContent = msg; e.classList.toggle('hidden', !msg); }
+        async function handleRSVP(e) {
+            e.preventDefault(); rsvpError('');
+            const v = id => document.getElementById(id).value.trim();
+            if (!v('r-name') || !v('r-phone')) return rsvpError('Please enter your name and phone number.');
+            if (!v('r-attend')) return rsvpError('Please tell us if you will be attending.');
+            if (!/^[0-9 +-]{8,15}$/.test(v('r-phone'))) return rsvpError('Please enter a valid phone number.');
+            if (!RSVP_SCRIPT_URL.startsWith('https://')) return rsvpError('RSVP is not connected yet. Please call the numbers below.');
+            const btn = document.getElementById('rsvp-submit'); const label = btn.textContent;
+            btn.disabled = true; btn.textContent = 'Sending...';
+            const data = { name: v('r-name'), phone: '+91 ' + v('r-phone'), guests: v('r-guests'), attending: v('r-attend'),
+                           arrivalDate: v('r-date'), arrivalTime: v('r-time'), transport: v('r-mode'), notes: v('r-note') };
+            try {
+                await fetch(RSVP_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+                document.getElementById('rsvp-success').classList.remove('hidden');
+            } catch (err) { rsvpError('Could not send. Please check your connection and try again.'); }
+            btn.disabled = false; btn.textContent = label;
+        }
+        function resetRSVP() {
+            document.getElementById('rsvp-form').reset();
+            document.querySelectorAll('.att-btn').forEach(b => b.classList.remove('on'));
+            document.getElementById('r-attend').value = '';
+            document.getElementById('rsvp-success').classList.add('hidden');
         }
     </script>
 </body>
