@@ -614,17 +614,6 @@
                 <button onclick="resetRSVP()" style="margin-top:.6rem; padding:.7rem 1.6rem; border:1px solid #6b1040; color:#6b1040; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; font-weight:700">Submit another response</button>
             </div>
         </div>
-            <div id="wish-card" class="mx-auto mt-10 text-center" style="max-width:36rem; padding:2rem 1.4rem; border:1px solid rgba(240,217,154,.55); border-radius:6px; background:rgba(252,242,224,.96)">
-            <h3 class="font-names" style="color:#6b1040; font-size:2.4rem; line-height:1.2">Send your wishes</h3>
-            <p style="color:#4a2a2a; font-size:1.1rem; margin:.4rem 0 1.2rem">Your blessing goes straight to Niwanshu &amp; Ritvika on WhatsApp.</p>
-            <form onsubmit="handleWish(event)" class="space-y-4 text-left" novalidate>
-                <div><label class="rl" for="w-name">Your name</label><input id="w-name" class="rsvp-input" type="text" placeholder="Your name"></div>
-                <div><label class="rl" for="w-msg">Your wishes</label><textarea id="w-msg" class="rsvp-input" rows="4" placeholder="Write your blessings for the couple..."></textarea></div>
-                <p id="wish-msg" class="hidden text-center" style="font-size:1.05rem"></p>
-                <button id="wish-submit" type="submit" class="w-full text-white font-serif font-semibold uppercase shadow-lg transition-all active:scale-95"
-                        style="padding:1.1rem; letter-spacing:.3em; font-size:.85rem; border:1px solid #b98a45; border-radius:4px; background:linear-gradient(135deg,#e8cd96,#b98a45 55%,#8a6338)">Send wishes</button>
-            </form>
-        </div>
     </section>
 
     <footer class="site-footer px-5 pt-14 pb-10 text-center">
@@ -967,20 +956,6 @@
                 await fetch(RSVP_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
                 document.getElementById('rsvp-success').classList.remove('hidden');
             } catch (err) { rsvpError('Could not send. Please check your connection and try again.'); }
-            btn.disabled = false; btn.textContent = label;
-        }
-        async function handleWish(e) {
-            e.preventDefault();
-            const m = document.getElementById('wish-msg'), btn = document.getElementById('wish-submit');
-            const show = (t, ok) => { m.textContent = t; m.style.color = ok ? '#2e6b3a' : '#b3261e'; m.classList.remove('hidden'); };
-            const name = document.getElementById('w-name').value.trim(), msg = document.getElementById('w-msg').value.trim();
-            if (!name || !msg) return show('Please enter your name and your wishes.', false);
-            if (!RSVP_SCRIPT_URL.startsWith('https://')) return show('Wishes are not connected yet.', false);
-            const label = btn.textContent; btn.disabled = true; btn.textContent = 'Sending...';
-            try {
-                await fetch(RSVP_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ type: 'wish', name, message: msg }) });
-                document.getElementById('w-msg').value = ''; show('Thank you! Your wishes have been delivered.', true);
-            } catch (err) { show('Could not send. Please try again.', false); }
             btn.disabled = false; btn.textContent = label;
         }
         function resetRSVP() {
