@@ -619,6 +619,16 @@
             Object.keys(map).forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
         })();
 
+        // Menu links scroll smoothly without adding #section to the address bar (keeps ?v= links clean)
+        document.addEventListener('click', e => {
+            const a = e.target.closest && e.target.closest('a[href^="#"]');
+            if (!a) return;
+            const el = document.getElementById(a.getAttribute('href').slice(1));
+            if (!el) return;
+            e.preventDefault();
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+
         // ===== Invite version: ?v=1 (wedding day only), ?v=2 (two days), anything else = all three days =====
         const VARIANTS = {
             '1': { days: ['23'],             start: '20270123', label: '1-day',  from: '23', text: 'Reception (23 Jan evening) and Pheras (4:00 AM, 24 Jan).' },
