@@ -243,7 +243,7 @@
             </div>
             <p class="font-serif uppercase mt-4" style="color:#c9a95c; letter-spacing:.3em; font-size:.7rem">Tap to reveal our wedding date</p>
             <div id="cal-actions" class="hidden mt-5 flex-col items-center gap-3 transition-opacity duration-700" style="opacity:0">
-                <p class="font-serif italic" style="color:#e6dcc4; font-size:1.05rem">Save the dates — 21 to 24 January 2027</p>
+                <p class="font-serif italic" style="color:#e6dcc4; font-size:1.05rem"><span id="cal-range">Save the dates</span></p>
                 <div class="flex flex-wrap items-center justify-center gap-3">
                     <button onclick="downloadICS()" class="inline-flex items-center gap-2 px-6 py-2.5 text-white font-serif font-semibold uppercase text-xs shadow-lg border border-gold-300 active:scale-95" style="letter-spacing:.2em; background:linear-gradient(135deg,#E5C789,#C59B27,#9A771C)">
                         <i data-lucide="calendar-plus" class="w-4 h-4"></i> Add to Calendar
@@ -336,7 +336,7 @@
                 <h2 style="color:#6b1040; font-size:clamp(2.4rem, 9vw, 4rem); line-height:1.1; font-weight:500">Wedding Itinerary</h2>
             </div>
             
-            <div style="margin-bottom:2.4rem">
+            <div data-day="21" style="margin-bottom:2.4rem">
                 <div class="flex items-end" style="gap:1rem; margin-bottom:1.4rem">
                     <span style="color:#6b1040; font-size:clamp(4.5rem,18vw,6.5rem); line-height:.85; font-weight:500">21</span>
                     <div style="padding-bottom:.4rem">
@@ -353,7 +353,7 @@
                 </div>
                 </div>
             </div>
-            <div style="margin-bottom:2.4rem">
+            <div data-day="22" style="margin-bottom:2.4rem">
                 <div class="flex items-end" style="gap:1rem; margin-bottom:1.4rem">
                     <span style="color:#6b1040; font-size:clamp(4.5rem,18vw,6.5rem); line-height:.85; font-weight:500">22</span>
                     <div style="padding-bottom:.4rem">
@@ -376,7 +376,7 @@
                 </div>
                 </div>
             </div>
-            <div style="margin-bottom:2.4rem">
+            <div data-day="23" style="margin-bottom:2.4rem">
                 <div class="flex items-end" style="gap:1rem; margin-bottom:1.4rem">
                     <span style="color:#6b1040; font-size:clamp(4.5rem,18vw,6.5rem); line-height:.85; font-weight:500">23</span>
                     <div style="padding-bottom:.4rem">
@@ -619,13 +619,25 @@
             Object.keys(map).forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
         })();
 
+        // ===== Invite version: ?v=1 (wedding day only), ?v=2 (two days), anything else = all three days =====
+        const VARIANTS = {
+            '1': { days: ['23'],             start: '20270123', label: '1-day',  from: '23', text: 'Reception (23 Jan evening) and Pheras (4:00 AM, 24 Jan).' },
+            '2': { days: ['22', '23'],       start: '20270122', label: '2-day',  from: '22', text: 'Haldi Carnival & Sangeet (22 Jan), Reception (23 Jan evening) and Pheras (4:00 AM, 24 Jan).' },
+            '3': { days: ['21', '22', '23'], start: '20270121', label: '3-day',  from: '21', text: 'Mehendi (21 Jan), Haldi Carnival & Sangeet (22 Jan), Reception (23 Jan evening) and Pheras (4:00 AM, 24 Jan).' }
+        };
+        const VARIANT = VARIANTS[new URLSearchParams(location.search).get('v')] || VARIANTS['3'];
+        document.querySelectorAll('#events [data-day]').forEach(el => {
+            if (!VARIANT.days.includes(el.dataset.day)) el.style.display = 'none';
+        });
+
         // Add-to-calendar (shown after the date is revealed)
         const CAL = {
             title: "Niwanshu & Dr. Ritvika's Wedding",
-            start: '20270121', endExclusive: '20270125',   // 21–24 Jan 2027, all-day
+            start: VARIANT.start, endExclusive: '20270125',   // always ends after the 4 AM pheras on 24 Jan
             location: 'Khatu Bagh Resort, Reengus Road, Khatoo, Khatu Shyamji, Rajasthan 332602',
-            details: 'Mehendi (21 Jan), Haldi Carnival & Sangeet (22 Jan), Reception (23 Jan evening) and Pheras (4:00 AM, 24 Jan). With the blessings of the Maheshwari and Kheria families.'
+            details: VARIANT.text + ' With the blessings of the Maheshwari and Kheria families.'
         };
+        document.getElementById('cal-range').textContent = 'Save the dates — ' + VARIANT.from + ' to 24 January 2027';
         function showCal() {
             const box = document.getElementById('cal-actions');
             box.classList.remove('hidden'); box.classList.add('flex');
@@ -735,7 +747,7 @@
             const btn = document.getElementById('rsvp-submit'); const label = btn.textContent;
             btn.disabled = true; btn.textContent = 'Sending...';
             const data = { name: v('r-name'), phone: '+91 ' + v('r-phone'), guests: v('r-guests'), attending: v('r-attend'),
-                           arrivalDate: v('r-date'), arrivalTime: v('r-time'), transport: v('r-mode'), notes: v('r-note') };
+                           invite: VARIANT.label, arrivalDate: v('r-date'), arrivalTime: v('r-time'), transport: v('r-mode'), notes: v('r-note') };
             try {
                 await fetch(RSVP_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
                 document.getElementById('rsvp-success').classList.remove('hidden');
